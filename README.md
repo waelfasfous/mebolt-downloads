@@ -1,2 +1,5 @@
 # mebolt-downloads
-Official Mebolt Tweaks developer preview downloads for Windows x64. Unsigned evaluation builds; not a certified production release.
+
+Old test builds of Mebolt Tweaks (0.2.x, October 2026). They are no longer updated.
+
+Download the current version from [mebolt.com/download](https://mebolt.com/download). See also the [project page](https://github.com/WaelAlQaisi/mebolt-tweaks).
